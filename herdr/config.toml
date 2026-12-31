@@ -68,5 +68,5 @@ prompt_new_tab_name = false
 scrollback_limit_bytes = 50000000
 
 [theme]
-name = "catppuccin"
+name = "tokyo-night"
 auto_switch = false

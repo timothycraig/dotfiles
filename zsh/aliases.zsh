@@ -28,6 +28,9 @@ alias lt="eza --tree --level=2 --long --icons --git"
 # Dirs
 alias ..="cd .."
 
+# Reload shell config and rebuild the command hash table
+alias reload="source ~/.zshrc && rehash"
+
 # Get public ip address
 alias getpubip="dig -4 TXT +short o-o.myaddr.l.google.com @ns1.google.com | tee /dev/tty | pbcopy"
 
